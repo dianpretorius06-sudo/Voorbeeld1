@@ -1,0 +1,11 @@
+body{
+    background-image:url(valentines.m.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    h1{text-align: center;}
+    h1{font-size: 1cm;}
+    h2{text-align: center;}
+    h2 {font-size: 1cm;}
+    h2{transform: translateY(20px);}
+
+}

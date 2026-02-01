@@ -1,0 +1,10 @@
+body{
+background-image: url(valentines.m.png);
+background-repeat: no-repeat;
+background-size: cover;
+h1{text-align: center;}
+h1{tab-size: 10cm;}
+h1{color: darkred;}
+h1{transform: translateY(250px);}
+h1{font-size: 1cm;}
+}
